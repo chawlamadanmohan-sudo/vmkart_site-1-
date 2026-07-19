@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VMKart | Curated Celebrations</title><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root { --ink:#35251f; --wine:#743e3b; --rose:#f4e7e1; --sand:#fbf7f2; --gold:#b68a55; --line:#e5d9cf; }
+* { box-sizing:border-box; } html { scroll-behavior:smooth; }
+body { margin:0; color:var(--ink); background:var(--sand); font-family:'DM Sans',Arial,sans-serif; line-height:1.55; }
+a { color:inherit; text-decoration:none; }
+.site-header { background:rgba(251,247,242,.96); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav { max-width:1180px; min-height:78px; display:flex; align-items:center; justify-content:space-between; margin:auto; padding:12px 28px; gap:25px; }
+.brand { font:700 22px/1 'Cormorant Garamond',serif; letter-spacing:.02em; color:var(--wine); }
+.brand small { display:block; color:var(--gold); font:500 10px/1.2 'DM Sans',sans-serif; text-transform:uppercase; letter-spacing:.22em; margin-top:5px; }
+.nav-links { display:flex; gap:23px; font-size:13px; font-weight:600; }
+.nav-links a { padding:8px 0; border-bottom:2px solid transparent; }.nav-links a[href="trending.html"] { font-size:12px; letter-spacing:-.02em; }.nav-links a.nav-explore { border:1px solid var(--gold); padding:8px 12px; border-bottom:1px solid var(--gold); }.nav-links a.nav-explore:hover { background:var(--rose); }.nav-links a:hover,.nav-links a.active { color:var(--wine); border-color:var(--gold); }
+.trust-badges { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; padding:10px 28px; background:var(--rose); border-bottom:1px solid var(--line); font:600 11.5px 'DM Sans',sans-serif; color:var(--wine); text-align:center; }
+.trust-badges span { display:inline-flex; align-items:center; gap:6px; letter-spacing:.02em; }
+.trust-badges span::before { content:'✓'; color:var(--gold); font-weight:700; }
+
+.hero { min-height:510px; display:grid; place-items:center; text-align:center; padding:92px 28px; background:linear-gradient(110deg,rgba(53,37,31,.7),rgba(116,62,59,.36)),url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=85') center/cover; color:#fff; }
+.hero.home { display:flex; flex-direction:column; align-items:center; background:#fbf7f2; padding:28px 20px 4px; }
+.hero.home .hero-content { margin-top:0; width:max-content; max-width:calc(100% - 40px); }
+.hero.home .hero-content > :not(.button) { display:none; }
+.hero.home .button { box-shadow:0 6px 18px rgba(53,37,31,.18); }
+.hero.trending { display:flex; flex-direction:column; align-items:center; background:#fbf7f2; padding:28px 20px 4px; }
+.hero.trending .hero-content { margin-top:0; width:max-content; max-width:calc(100% - 40px); }
+.hero.trending .hero-content > :not(.button) { display:none; }
+.hero.trending .button { box-shadow:0 6px 18px rgba(53,37,31,.18); }
+.hero-photo { display:block; width:100%; max-width:860px; max-height:440px; height:auto; object-fit:contain; margin:0 auto; }
+.hero-content { max-width:720px; }.eyebrow { text-transform:uppercase; letter-spacing:.23em; font-size:11px; font-weight:600; color:var(--gold); }.hero .eyebrow{color:#f2d5ac}
+h1,h2,h3 { font-family:'Cormorant Garamond',Georgia,serif; margin:.25em 0; line-height:1.02; }.hero h1 { font-size:clamp(52px,8vw,88px); }.hero p { max-width:570px; margin:20px auto 30px; font-size:17px; }
+.button { display:inline-block; padding:13px 25px; background:var(--wine); color:#fff; font-size:13px; font-weight:600; letter-spacing:.04em; border:1px solid var(--wine); transition:.2s; }.button:hover { background:#592e2b; }.button.light { background:transparent; border-color:#fff; margin-left:8px; }.button.light:hover { background:#fff; color:var(--wine); }
+.section { max-width:1180px; margin:auto; padding:80px 28px; }
+#index-ventures { padding-top:20px; }
+#trending-collection { padding-top:20px; }.section-heading { text-align:center; max-width:620px; margin:0 auto 38px; }.section-heading h2 { font-size:48px; }.section-heading p { margin:10px 0 0; color:#6e6059; }
+.ventures { display:grid; grid-template-columns:repeat(5,1fr); gap:18px; }.cards,.gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }.venture { min-height:315px; padding:22px; display:flex; flex-direction:column; justify-content:end; position:relative; z-index:1; background:linear-gradient(0deg,rgba(34,23,20,.82),rgba(34,23,20,.08) 72%),var(--image) center/cover; background-size:cover,100%; color:white; transition:transform .3s ease,box-shadow .3s ease,background-size .45s ease; }.venture:hover,.venture:focus-visible { transform:scale(1.1); z-index:3; background-size:cover,118%; box-shadow:0 18px 34px rgba(53,37,31,.3); outline:2px solid var(--gold); }.venture h3 { font-size:28px; text-shadow:0 2px 5px rgba(0,0,0,.65); }.venture p { font-size:13px; text-shadow:0 1px 3px rgba(0,0,0,.65); }.venture span { font-size:12px; font-weight:600; color:#f2d5ac; }
+.intro { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }.intro-art { height:510px; background:#fff url('images/img_001.jpg') center/contain no-repeat; }.intro h2 { font-size:52px; }.intro p { color:#6e6059; }
+.category { background:#fff; padding:27px 22px; border:1px solid var(--line); text-align:center; position:relative; overflow:hidden; }.category .number { color:var(--gold); font:600 14px 'Cormorant Garamond',serif; }.category h3 { font-size:29px; }.category::after { content:'UPCOMING'; position:absolute; inset:0; display:grid; place-items:center; background:rgba(135,30,40,.57); color:#fff; font:700 14px 'DM Sans',sans-serif; letter-spacing:.18em; text-shadow:0 1px 3px rgba(0,0,0,.25); pointer-events:none; }.category.available::after { content:none; }.category[href] { display:block; cursor:pointer; transition:transform .2s,box-shadow .2s; }.category[href]:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(53,37,31,.16); }
+.jewels-cards { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:880px; margin-left:auto; margin-right:auto; }
+.gifting-cards { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:590px; margin-left:auto; margin-right:auto; }
+.home-decor-cards { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:880px; margin-left:auto; margin-right:auto; }
+.festive-seasonal-cards { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:590px; margin-left:auto; margin-right:auto; }
+.season-panels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding-top:0; }.season-panel { padding:22px; background:#fff; border:1px solid var(--line); text-align:center; scroll-margin-top:95px; }.season-panel h3 { font-size:29px; }.season-panel p { color:#796a62; margin:5px 0 0; }
+.sub-tab-group { display:none; }.sub-tab-group.open { display:block; }
+@media(max-width:800px){.season-panels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gallery { grid-template-columns:repeat(3,1fr); }.gallery-item { height:295px; background:var(--image) center/cover; position:relative; }.gallery-item span { position:absolute; bottom:0; width:100%; padding:13px; color:#fff; font-size:13px; background:linear-gradient(transparent,rgba(0,0,0,.7)); }
+.clickable-item { cursor:pointer; transition:transform .2s,box-shadow .2s; }.clickable-item:hover,.clickable-item:focus-visible { transform:translateY(-4px); box-shadow:0 12px 24px rgba(53,37,31,.16); outline:2px solid var(--gold); outline-offset:3px; }
+.cta { background:var(--wine); color:#fff; text-align:center; padding:76px 28px; }.cta h2 { font-size:48px; }.cta p { max-width:530px; margin:10px auto 27px; color:#f5e2dd; }.cta .button { background:#fff; color:var(--wine); border-color:#fff; }
+.site-footer { background:#2d201d; color:#eaded7; text-align:center; padding:39px 28px; }.site-footer .brand { color:#fff; display:inline-block; }.site-footer p { color:#baa8a0; font-size:13px; margin:20px 0 0; }.footer-contact { display:flex; justify-content:center; flex-wrap:wrap; gap:8px 23px; margin-top:18px; font-size:14px; }.footer-contact a { color:#f2d5ac; }.footer-contact a:hover { text-decoration:underline; }
+@media(max-width:800px){ .nav{padding:12px 18px}.nav-links{gap:12px;font-size:11px;flex-wrap:wrap;justify-content:flex-end}.brand{font-size:20px}.ventures,.cards{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}.intro{grid-template-columns:1fr;gap:30px}.intro-art{height:440px}.section{padding:60px 20px}.hero{min-height:470px}.section-heading h2{font-size:42px} }
+@media(max-width:460px){.nav-links{display:none}.ventures,.cards,.gallery{grid-template-columns:1fr}.hero h1{font-size:54px}.button.light{margin-top:9px;margin-left:0}}
+
+.product-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; max-width:760px; margin:auto; }.product-card { background:#fff; border:1px solid var(--line); text-align:center; overflow:hidden; position:relative; z-index:1; transition:transform .3s ease,box-shadow .3s ease; }.product-card:hover,.product-card:focus-within { transform:scale(1.045); z-index:3; box-shadow:0 18px 34px rgba(53,37,31,.22); }.product-card img { width:100%; height:330px; object-fit:contain; background:#f8f7f5; display:block; transition:transform .35s ease; }.product-card:hover img,.product-card:focus-within img { transform:scale(1.09); }.product-card-body { padding:19px; }.product-card h3 { font-size:29px; }.price { margin:7px 0 16px; color:var(--wine); font-weight:700; }.price small { display:block; font-weight:400; color:#796a62; margin-top:3px; }.product-cat { text-transform:uppercase; letter-spacing:.12em; font-size:11px; font-weight:600; color:var(--gold); margin:0 0 4px; }.product-cat span { color:var(--line); }.new-badge { position:absolute; top:12px; left:12px; z-index:2; background:var(--wine); color:#fff; font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:5px 11px; border-radius:2px; box-shadow:0 6px 14px rgba(53,37,31,.28); }.shipping-eta { margin:8px 0 0; font-size:11px; font-weight:600; color:var(--gold); letter-spacing:.03em; }.shipping .shipping-eta { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); font-size:12px; }.product-qty { display:inline-flex; align-items:center; height:42px; margin-right:7px; border:1px solid var(--line); vertical-align:middle; }.product-qty button { width:33px; height:100%; border:0; background:#fff; color:var(--wine); font-size:19px; cursor:pointer; }.product-qty input { width:34px; height:100%; border:0; border-left:1px solid var(--line); border-right:1px solid var(--line); text-align:center; font:600 14px 'DM Sans',sans-serif; appearance:textfield; }.product-qty input::-webkit-inner-spin-button,.product-qty input::-webkit-outer-spin-button { appearance:none; margin:0; }.shipping-note { max-width:760px; margin:32px auto 0; padding:22px; border-left:3px solid var(--gold); background:var(--rose); color:#604540; }.shipping-note h3 { font-size:27px; }.shipping-note p { margin:5px 0; }
+.cart-toggle { position:fixed; z-index:20; right:22px; bottom:22px; border:0; background:var(--wine); color:#fff; padding:13px 18px; font:600 13px 'DM Sans',sans-serif; cursor:pointer; box-shadow:0 8px 23px rgba(53,37,31,.25); }.cart-count { display:inline-grid; place-items:center; width:20px; height:20px; margin-left:5px; border-radius:50%; background:#fff; color:var(--wine); font-size:11px; }.cart-panel { position:fixed; z-index:30; top:0; right:0; width:min(410px,100%); height:100vh; padding:24px; background:var(--sand); transform:translateX(105%); transition:transform .25s; overflow:auto; }.cart-panel.open { transform:translateX(0); }.cart-backdrop { display:none; position:fixed; z-index:25; inset:0; background:rgba(28,19,17,.45); }.cart-backdrop.open { display:block; }.cart-head { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }.cart-head h2 { font-size:42px; }.cart-close { font-size:29px; border:0; background:none; cursor:pointer; }.cart-item { display:flex; justify-content:space-between; align-items:center; padding:16px 0; border-bottom:1px solid var(--line); }.cart-item small { display:block; color:#796a62; margin-top:3px; }.quantity { display:flex; gap:11px; align-items:center; }.quantity button { width:28px; height:28px; border:1px solid var(--line); background:#fff; cursor:pointer; }.shipping { margin:25px 0 18px; padding:17px; background:var(--rose); }.shipping h3 { font-size:25px; }.shipping label { display:block; margin:10px 0; cursor:pointer; }.cart-total > div { display:flex; justify-content:space-between; padding:8px 0; }.cart-total .grand-total { border-top:1px solid var(--line); margin-top:7px; padding-top:13px; font-size:18px; }.checkout { width:100%; margin-top:20px; cursor:pointer; }.empty-cart { color:#796a62; }
+@media(max-width:600px){.product-grid{grid-template-columns:1fr}.product-card img{height:280px}.cart-toggle{right:15px;bottom:15px}.delivery-toggle{right:15px}}
+.returns-policy { margin:20px 0 0; padding:13px; background:#f5e2dd; border-left:3px solid var(--wine); color:#604540; font-size:12px; line-height:1.45; }
+.payment-box,.customer-details { margin-top:20px; padding:16px; background:#fff; border:1px solid var(--line); }.payment-box { text-align:center; }.payment-box h3,.customer-details h3 { font-size:25px; }.payment-box img { display:block; width:min(100%,220px); margin:10px auto; }.payment-box p { margin:5px 0 0; font-size:12px; color:#796a62; }.customer-details label { display:block; margin-top:11px; font-size:12px; font-weight:600; }.customer-details input[type="text"],.customer-details input[type="tel"] { width:100%; margin-top:4px; padding:10px; border:1px solid var(--line); background:#fbf7f2; font:14px 'DM Sans',sans-serif; }.customer-details .paid-check { display:flex; gap:8px; align-items:flex-start; font-weight:400; line-height:1.35; }.customer-details .paid-check input { margin:2px 0 0; }
+.cod-policy { margin:14px 0 0; padding:12px; background:#fff4dc; border-left:3px solid var(--gold); color:#604540; font-size:12px; line-height:1.45; }
+.query-page { min-height:calc(100vh - 78px); display:grid; place-items:center; padding:70px 20px; background:linear-gradient(135deg,var(--rose),var(--sand)); }.query-card { width:min(620px,100%); padding:42px; background:#fff; border:1px solid var(--line); box-shadow:0 16px 45px rgba(53,37,31,.1); }.query-card h1 { font-size:55px; }.query-card > p { color:#796a62; margin-top:8px; }.query-card form { margin-top:27px; }.query-card label { display:block; margin-top:15px; font-size:13px; font-weight:600; }.query-card input,.query-card textarea { display:block; width:100%; margin-top:5px; padding:12px; border:1px solid var(--line); background:var(--sand); color:var(--ink); font:14px 'DM Sans',sans-serif; }.query-card textarea { resize:vertical; }.query-card .button { margin-top:22px; cursor:pointer; }.form-note,#query-status { color:#796a62; font-size:12px; margin:14px 0 0; }#query-status { color:var(--wine); font-weight:600; }
+.order-modal { display:none; position:fixed; z-index:50; inset:0; padding:25px; overflow:auto; background:rgba(35,25,22,.56); }.order-modal.open { display:grid; place-items:center; }.order-modal-card { position:relative; width:min(580px,100%); padding:34px; background:var(--sand); box-shadow:0 20px 55px rgba(0,0,0,.3); }.order-modal-card h2 { font-size:47px; }.order-modal-card > p { color:#796a62; }.order-modal-close { position:absolute; top:13px; right:16px; border:0; background:transparent; font-size:30px; cursor:pointer; }.order-details-form { margin-top:18px; }.order-details-form label { display:block; margin-top:11px; font-size:12px; font-weight:600; }.order-details-form input,.order-details-form textarea { display:block; width:100%; margin-top:4px; padding:10px; border:1px solid var(--line); background:#fff; font:14px 'DM Sans',sans-serif; }.order-details-form textarea { resize:vertical; }.order-details-form .button { margin-top:20px; cursor:pointer; }
+.delivery-toggle { position:fixed; z-index:20; right:22px; bottom:75px; border:1px solid var(--gold); background:#fff; color:var(--wine); padding:11px 15px; font:600 12px 'DM Sans',sans-serif; cursor:pointer; box-shadow:0 7px 18px rgba(53,37,31,.18); }.delivery-toggle:hover { background:var(--rose); }
+.checkout-paid { display:flex; gap:8px; align-items:flex-start; margin:17px 0 0; padding:12px; background:#fff; border:1px solid var(--line); color:#604540; font-size:12px; line-height:1.4; }.checkout-paid input { margin:2px 0 0; }
+.restock-modal { display:none; position:fixed; z-index:60; inset:0; padding:25px; overflow:auto; background:rgba(35,25,22,.56); }.restock-modal.open { display:grid; place-items:center; }
+.restock-modal-card { position:relative; width:min(440px,100%); padding:36px 32px; text-align:center; background:var(--sand); box-shadow:0 20px 55px rgba(0,0,0,.3); animation:restock-pop .28s ease; }
+.restock-modal-close { position:absolute; top:13px; right:16px; border:0; background:transparent; font-size:26px; cursor:pointer; color:#9c8a80; }.restock-modal-close:hover { color:var(--wine); }
+.restock-icon { width:58px; height:58px; margin:0 auto 14px; display:grid; place-items:center; border-radius:50%; background:var(--rose); color:var(--wine); font-size:26px; }
+.restock-modal-card h2 { font-size:32px; margin-top:4px; }.restock-modal-card p { color:#796a62; margin:10px 0 24px; font-size:14px; line-height:1.55; }
+.restock-modal-card .button { width:100%; }
+@keyframes restock-pop { from { transform:scale(.92); opacity:0; } to { transform:scale(1); opacity:1; } }
+.nav-links { display:none; }
+.menu-toggle { width:44px; height:40px; display:grid; place-content:center; gap:5px; border:1px solid var(--line); background:#fff; color:var(--wine); cursor:pointer; }
+.menu-toggle span { display:block; width:21px; height:2px; background:currentColor; transition:transform .2s,opacity .2s; }
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform:translateY(7px) rotate(45deg); }.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity:0; }.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.site-menu { position:fixed; z-index:55; top:0; right:0; width:min(340px,88vw); height:100vh; padding:94px 30px 30px; background:var(--sand); box-shadow:-14px 0 35px rgba(53,37,31,.18); transform:translateX(105%); transition:transform .25s ease; overflow:auto; }
+.site-menu.open { transform:translateX(0); }.site-menu h2 { font-size:36px; color:var(--wine); }.site-menu a { display:block; padding:12px 0; border-bottom:1px solid var(--line); font-size:15px; font-weight:600; }.site-menu a:hover { color:var(--wine); }.site-menu-close { position:absolute; top:18px; right:18px; width:38px; height:38px; border:1px solid var(--line); background:#fff; color:var(--wine); font-size:22px; line-height:1; border-radius:50%; cursor:pointer; }.site-menu-close:hover { background:var(--rose); border-color:var(--gold); }.site-menu-backdrop { display:none; position:fixed; z-index:50; inset:0; background:rgba(35,25,22,.45); }.site-menu-backdrop.open { display:block; }
+.header-actions { display:flex; align-items:center; gap:8px; margin-left:auto; }.header-actions .cart-toggle,.header-actions .delivery-toggle,.header-actions .header-trending { position:static; right:auto; bottom:auto; padding:9px 11px; font-size:11px; box-shadow:none; white-space:nowrap; }.header-actions .delivery-toggle,.header-actions .header-trending { background:#fff; border:1px solid var(--gold); color:var(--wine); font-weight:600; }.header-actions .cart-count { width:17px; height:17px; font-size:10px; }
+.trending-highlight { animation:trendingGlow 3s ease-in-out infinite; border-color:transparent !important; }
+@keyframes trendingGlow {
+  0%   { background:var(--wine); color:#fff; }
+  33%  { background:var(--gold); color:#3a2620; }
+  66%  { background:#2f7d5f; color:#fff; }
+  100% { background:var(--wine); color:#fff; }
+}
+@media(max-width:680px){ .header-actions { gap:5px; }.header-actions .delivery-toggle { font-size:0; width:38px; padding:9px; }.header-actions .delivery-toggle::after { content:'Delivery'; font-size:10px; }.header-actions .header-trending { font-size:0; width:38px; padding:9px; }.header-actions .header-trending::after { content:'Trending'; font-size:10px; }.header-actions a.nav-explore::after { content:'Explore'; }.header-actions a[href="index.html"].header-trending::after { content:'Home'; }.header-actions .cart-toggle { padding:9px 8px; } }
+</style></head><body>
+<div class="page-view" data-page="index" style="display:block"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a class="active" href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero home" aria-label="VMKart: Jewels, Gifting, Wedding and Home Decor, Seasonal"><img class="hero-photo" src="images/img_002.jpg" alt="VMKart logo with Jewels, Gifting, Home Decor, Seasonal, Healthcare and Electronics" loading="eager" fetchpriority="high" decoding="async"><div class="hero-content"></div></section>
+<section class="section" id="index-ventures"><div class="section-heading"><div class="eyebrow">Our collections</div><h2>Something special for every occasion</h2><p>Discover five distinct worlds, all united by a love of beautiful details.</p></div><div class="ventures"><a class="venture" href="jewels.html" style="--image:url('images/img_003.jpg')"><span>01 · Adornment</span><h3>Jewels</h3><p>Elegant pieces to make every moment shine.</p></a><a class="venture" href="gifting.html" style="--image:url('images/img_004.jpg')"><span>02 · Thoughtful gifting</span><h3>Gifting</h3><p>Meaningful gifts and beautiful hampers.</p></a><a class="venture" href="home-decor.html" style="--image:url('images/img_005.jpg')"><span>03 · Beautiful spaces</span><h3>Home Decor</h3><p>Pieces that make every corner special.</p></a><a class="venture" href="seasonal.html" style="--image:url('images/img_006.jpg')"><span>04 · Festive moments</span><h3>Festive &amp; Seasonal</h3><p>Fresh finds for every festival and season.</p></a><a class="venture" href="healthcare-electronics.html" style="--image:url('images/img_007.jpg')"><span>05 · Everyday essentials</span><h3>Healthcare &amp; Electronics</h3><p>Helpful everyday products for wellbeing and modern living.</p></a></div></section>
+<section class="section" id="newly-launched" style="padding-top:20px"><div class="section-heading"><div class="eyebrow">Fresh in store</div><h2>Newly launched</h2><p>The latest additions to our collections.</p></div><div class="product-grid"><article class="product-card new-arrival" data-product="Peacock Diwali Toran (Set of 2)" data-price="199"><span class="new-badge">New</span><img src="images/img_008.jpg" alt="Peacock Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><p class="product-cat">Festive &amp; Seasonal <span>&middot;</span> Diwali</p><h3>Peacock Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article><article class="product-card new-arrival" data-product="Floral Diwali Toran (Set of 2)" data-price="199"><span class="new-badge">New</span><img src="images/img_009.jpg" alt="Yellow and pink floral Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><p class="product-cat">Festive &amp; Seasonal <span>&middot;</span> Diwali</p><h3>Floral Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article></div></section>
+
+<section class="section"><div class="intro"><div class="intro-art"></div><div><div class="eyebrow">The VMKart promise</div><h2>Made for your most meaningful moments.</h2><p>We believe the right little detail can make a celebration feel entirely your own. Our collections are selected to bring warmth, beauty and joy to the people and places you love.</p><a class="button" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>Jewels · Gifting · Home Decor · Festive &amp; Seasonal · Healthcare &amp; Electronics</p><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="trending" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a class="active" href="trending.html">Trending Now</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero trending" aria-label="Trendy Now: Jewels, Gifting, Home Decor, Festive and Seasonal, Healthcare and Electronics"><img class="hero-photo" src="images/img_010.webp" alt="Trendy Now: Jewels, Gifting, Home Decor, Festive and Seasonal, Healthcare and Electronics" loading="lazy" decoding="async"><div class="hero-content"></div></section><section class="section" id="trending-collection"><div class="section-heading"><div class="eyebrow">Right now</div><h2>Trending this week</h2><p>Our current customer favourites, back in stock and flying off the shelves.</p></div><div class="product-grid"><article class="product-card" data-product="Peacock Diwali Toran (Set of 2)" data-price="199"><img src="images/img_008.jpg" alt="Peacock Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><h3>Peacock Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article><article class="product-card" data-product="Floral Diwali Toran (Set of 2)" data-price="199"><img src="images/img_009.jpg" alt="Yellow and pink floral Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><h3>Floral Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article></div></section><section class="cta"><div class="eyebrow">Want a sneak peek?</div><h2>Ask us what's trending.</h2><p>We'll share our current picks and help you find something special.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27d%20like%20to%20know%20what%27s%20trending%20right%20now.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="jewels" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a class="active" href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('images/img_003.jpg');background-size:cover,contain;background-repeat:no-repeat,no-repeat;background-position:center,center;background-color:#fbf7f2;background-blend-mode:multiply,normal;"><div class="hero-content" style="display:none"><div class="eyebrow">Jewels by VMKart</div><h1>Everyday sparkle,<br>extraordinary you.</h1><p>Discover expressive, elegant jewellery selected for every mood and milestone.</p><a class="button" href="#jewels-collection">View collection</a></div></section><section class="section" id="jewels-collection"><div class="section-heading"><div class="eyebrow">Find your signature</div><h2>Our jewellery collections</h2><p>Beautiful finishing touches for gifting, dressing up and celebrating.</p></div><div class="cards jewels-cards"><div class="category"><div class="number">01</div><h3>Necklaces</h3><p>Delicate chains to statement sets.</p></div><a class="category" href="#jewels-earrings"><div class="number">02</div><h3>Earrings</h3><p>See our earring collection.</p></a><div class="category"><div class="number">03</div><h3>Fashion Jewels</h3><p>Trendy pieces to complete every look.</p></div></div></section><section class="section" id="jewels-earrings"><div class="section-heading"><div class="eyebrow">Featured earrings</div><h2>New pieces coming soon</h2><p>Our earrings collection is being restocked. Message us on WhatsApp to check current availability.</p></div></section><section class="cta"><div class="eyebrow">Need a recommendation?</div><h2>Let us help you find the perfect piece.</h2><p>Tell us the occasion and your style—we’ll share options tailored for you.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20your%20jewellery%20collection.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="gifting" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a class="active" href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('images/img_004.jpg');background-size:cover,contain;background-repeat:no-repeat,no-repeat;background-position:center,center;background-color:#fbf7f2;background-blend-mode:multiply,normal;"><div class="hero-content" style="display:none"><div class="eyebrow">Gifting by VMKart</div><h1>Give joy,<br>beautifully wrapped.</h1><p>Thoughtful gifts and keepsakes for the people who make life special.</p><a class="button" href="#gifting-collection">Explore gifting</a></div></section><section class="section" id="gifting-collection"><div class="section-heading"><div class="eyebrow">Made to delight</div><h2>Gifts for every connection</h2><p>Celebrate the personal, the professional and everything in between.</p></div><div class="cards gifting-cards"><div class="category"><div class="number">01</div><h3>Corporate Gifts</h3><p>Considered gifting for teams and clients.</p></div><a class="category" href="#gifting-gifts"><div class="number">02</div><h3>Wrapped with Love</h3><p>Thoughtful handmade gifts for every occasion.</p></a></div></section><section class="section" id="gifting-gifts"><div class="section-heading"><div class="eyebrow">Handmade gifts</div><h2>New pieces coming soon</h2><p>Our handmade gifts collection is being restocked. Message us on WhatsApp to check current availability.</p></div></section><section class="cta"><div class="eyebrow">Gifting made easy</div><h2>Tell us who you’re celebrating.</h2><p>We’ll help you put together a gift that feels just right.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20your%20gifting%20collection.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="home-decor" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a class="active" href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('images/img_005.jpg');background-size:cover,contain;background-repeat:no-repeat,no-repeat;background-position:center,center;background-color:#fbf7f2;background-blend-mode:multiply,normal;"><div class="hero-content" style="display:none"><div class="eyebrow">Wedding &amp; home decor</div><h1>Celebrate every<br>beautiful detail.</h1><p>Elegant finishing touches for heartfelt homes and unforgettable occasions.</p><a class="button" href="#home-decor-collection">Explore decor</a></div></section><section class="section" id="home-decor-collection"><div class="section-heading"><div class="eyebrow">Set the scene</div><h2>Decor for moments that matter</h2><p>Bring warmth, colour and personality to every corner of your celebration.</p></div><div class="cards home-decor-cards"><div class="category"><div class="number">01</div><h3>Floral Decor &amp; Garlands</h3><p>Fresh, festive and full of feeling.</p></div><a class="category" href="#home-decor-home-decor"><div class="number">02</div><h3>Home Accents</h3><p>See our home decor collection.</p></a><div class="category"><div class="number">03</div><h3>Special Occasions</h3><p>(Birthdays, anniversaries &amp; celebrations)</p></div></div></section><section class="section" id="home-decor-home-decor"><div class="section-heading"><div class="eyebrow">Home decor</div><h2>New pieces coming soon</h2><p>Our home decor collection is being restocked. Message us on WhatsApp to check current availability.</p></div></section><section class="cta"><div class="eyebrow">Planning something special?</div><h2>Let’s make it beautiful together.</h2><p>Share your vision and we’ll help bring your celebration to life.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20wedding%20and%20decor%20items.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="seasonal" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a class="active" href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('images/img_006.jpg');background-size:cover,contain;background-repeat:no-repeat,no-repeat;background-position:center,center;background-color:#fbf7f2;background-blend-mode:multiply,normal;"><div class="hero-content" style="display:none"><div class="eyebrow">Seasonal by VMKart</div><h1>There’s always<br>something to celebrate.</h1><p>Fresh, festive collections to bring each season’s magic home.</p><a class="button" href="#seasonal-collection">See the seasons</a></div></section><section class="section" id="seasonal-collection"><div class="section-heading"><div class="eyebrow">Festive &amp; seasonal collections</div><h2>Celebrate every season</h2><p>Explore festive celebrations and collections for every time of year.</p></div><div class="cards festive-seasonal-cards"><a class="category" href="#seasonal-festive"><div class="number">01</div><h3>Festive</h3><p>Holi, Diwali, Christmas &amp; other celebrations.</p></a><a class="category" href="#seasonal-seasonal-collections"><div class="number">02</div><h3>Seasonal</h3><p>Summer, Winter, Autumn &amp; Spring collections.</p></a></div></section><section class="section sub-tab-group" id="seasonal-festive"><div class="section-heading"><div class="eyebrow">Festive collections</div><h2>Choose a celebration</h2></div><div class="cards nested-tabs"><a class="category" href="#holi"><div class="number">01</div><h3>Holi</h3><p>Colourful celebrations.</p></a><a class="category available" href="#seasonal-diwali"><div class="number">02</div><h3>Diwali</h3><p>Festival of lights.</p></a><a class="category" href="#christmas"><div class="number">03</div><h3>Christmas</h3><p>Joy and togetherness.</p></a><a class="category" href="#other-festivals"><div class="number">04</div><h3>Other</h3><p>More festive moments.</p></a></div><div class="section-heading" id="seasonal-diwali" style="margin-top:44px"><div class="eyebrow">Diwali collection</div><h2>Festive decor for your home</h2><p>Handpicked Diwali accents to make your celebration shine.</p></div><div class="product-grid"><article class="product-card" data-product="Peacock Diwali Toran (Set of 2)" data-price="199"><img src="images/img_008.jpg" alt="Peacock Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><h3>Peacock Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article><article class="product-card" data-product="Floral Diwali Toran (Set of 2)" data-price="199"><img src="images/img_009.jpg" alt="Yellow and pink floral Diwali toran" loading="lazy" decoding="async"><div class="product-card-body"><h3>Floral Diwali Toran</h3><p class="price">Rs. 199 <small>Set of 2 pieces</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article></div></section><section class="section sub-tab-group" id="seasonal-seasonal-collections"><div class="section-heading"><div class="eyebrow">Seasonal collections</div><h2>Choose a season</h2></div><div class="cards nested-tabs"><a class="category" href="#summer"><div class="number">01</div><h3>Summer</h3><p>Sunshine and energy.</p></a><a class="category" href="#winter"><div class="number">02</div><h3>Winter</h3><p>Cozy and warm.</p></a><a class="category" href="#autumn"><div class="number">03</div><h3>Autumn</h3><p>Golden moments.</p></a><a class="category" href="#spring"><div class="number">04</div><h3>Spring</h3><p>Fresh beginnings.</p></a></div></section><section class="cta"><div class="eyebrow">Looking for this season’s collection?</div><h2>Ask us what’s new.</h2><p>Message us for the latest seasonal pieces and gifting ideas.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20your%20seasonal%20collection.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div><div class="page-view" data-page="healthcare-electronics" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a class="active" href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('images/img_007.jpg');background-size:cover,contain;background-repeat:no-repeat,no-repeat;background-position:center,center;background-color:#fbf7f2;background-blend-mode:multiply,normal;"><div class="hero-content" style="display:none"><div class="eyebrow">Healthcare &amp; electronics</div><h1>Everyday essentials,<br>all in one place.</h1><p>Practical products selected to support well-being, comfort and connected living.</p><a class="button" href="#healthcare-electronics-collection">Explore categories</a></div></section><section class="section" id="healthcare-electronics-collection"><div class="section-heading"><div class="eyebrow">Everyday essentials</div><h2>Useful finds for daily life</h2><p>Practical products selected to support well-being, comfort and connected living.</p></div><div class="cards"><div class="category"><div class="number">01</div><h3>Healthcare</h3><p>Daily wellness and care essentials.</p></div><div class="category"><div class="number">02</div><h3>Personal Care</h3><p>Helpful items for everyday comfort.</p></div><div class="category"><div class="number">03</div><h3>Mobile Accessories</h3><p>Smart essentials for life on the go.</p></div><div class="category"><div class="number">04</div><h3>Electronics</h3><p>Practical devices for your home.</p></div></div></section><section class="section" id="healthcare-electronics-products"><div class="section-heading"><div class="eyebrow">Healthcare &amp; Electronics</div><h2>New pieces coming soon</h2><p>Our healthcare and electronics collection is being restocked. Message us on WhatsApp to check current availability.</p></div></section><section class="cta"><div class="eyebrow">Looking for something specific?</div><h2>Send us your requirement.</h2><p>We’ll let you know what is currently available.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20healthcare%20or%20electronics%20products.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div><p>© 2026 VMKart. Made for beautiful moments.</p></footer></div><div class="page-view" data-page="query" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a class="active" href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="query-page"><div class="query-card"><div class="eyebrow">We’re here to help</div><h1>Send us a query</h1><p>Share your requirement and we’ll receive it on WhatsApp and email.</p><form id="query-query-form"><label>Your name<input name="name" type="text" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Contact number<input name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit Indian mobile number" required></label><label>Your query<textarea name="query" rows="5" required></textarea></label><button class="button" type="submit">Send Query</button><p class="form-note">WhatsApp and your email app will open with your message ready to send.</p><p id="query-query-status" aria-live="polite"></p></form></div></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div><p>© 2026 VMKart. Made for beautiful moments.</p></footer></div><div class="page-view" data-page="wedding" style="display:none"><header class="site-header"><nav class="nav"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><div class="nav-links"><a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a class="active" href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a><a href="#" class="nav-cart-link">Cart</a></div></nav><div class="trust-badges"><span>Prepaid Only</span><span>UPI Secure Payment</span><span>Handpicked Quality</span></div></header><main><section class="hero" style="background-image:linear-gradient(110deg,rgba(53,37,31,.67),rgba(116,62,59,.32)),url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=85')"><div class="hero-content"><div class="eyebrow">Wedding &amp; home decor</div><h1>Celebrate every<br>beautiful detail.</h1><p>Elegant finishing touches for heartfelt homes and unforgettable occasions.</p><a class="button" href="#wedding-collection">Explore decor</a></div></section><section class="section" id="wedding-collection"><div class="section-heading"><div class="eyebrow">Set the scene</div><h2>Decor for moments that matter</h2><p>Bring warmth, colour and personality to every corner of your celebration.</p></div><div class="cards"><div class="category"><div class="number">01</div><h3>Floral Decor</h3><p>Fresh, festive and full of feeling.</p></div><div class="category"><div class="number">02</div><h3>Garlands</h3><p>Traditional beauty with a refined touch.</p></div><a class="category" href="#wedding-home-decor"><div class="number">03</div><h3>Home Accents</h3><p>See our home decor collection.</p></a><div class="category"><div class="number">04</div><h3>Wedding Details</h3><p>For ceremonies worth remembering.</p></div></div></section><section class="section" id="wedding-home-decor"><div class="section-heading"><div class="eyebrow">Home decor</div><h2>Pieces that make a home</h2><p>Curated decor for warm, beautiful spaces.</p></div><div class="product-grid"><article class="product-card" data-product="Elegant Home Decor Set" data-price="999"><img src="images/img_011.jpg" alt="Elegant vases and home decor set" loading="lazy" decoding="async"><div class="product-card-body"><h3>Elegant Home Decor Set</h3><p class="price">Rs. 999 <small>Qty: 1</small></p><button class="button add-cart" type="button">Add to cart</button><p class="shipping-eta">Usually ships in 2-3 days</p></div></article></div><div class="shipping-note"><h3>Delivery and packing charges</h3><p>Delhi: Rs. 75</p><p>Outside Delhi: Rs. 150</p><p>Choose your delivery location at checkout; the charge is added once per order.</p></div></section><section class="cta"><div class="eyebrow">Planning something special?</div><h2>Let’s make it beautiful together.</h2><p>Share your vision and we’ll help bring your celebration to life.</p><a class="button" target="_blank" rel="noopener" href="https://wa.me/917065556674?text=Hello%20VMKart%2C%20I%27m%20interested%20in%20wedding%20and%20decor%20items.">Enquire on WhatsApp</a></section></main><footer class="site-footer"><a class="brand" href="index.html">VMKart<small>Everything you need, all in one place</small></a><p>© 2026 VMKart. Made for beautiful moments.</p><div class="footer-contact"><a href="tel:+917065556674">Phone: +91 70655 56674</a><a href="mailto:Contact.vmkart@gmail.com">Contact.vmkart@gmail.com</a></div></footer></div>
+<div class="restock-modal" id="restockModal" aria-hidden="true">
+  <div class="restock-modal-card">
+    <button type="button" class="restock-modal-close" id="restockModalClose" aria-label="Close">&times;</button>
+    <div class="restock-icon">⏳</div>
+    <h2 id="restockModalTitle">Restocking soon</h2>
+    <p id="restockModalText">We're refreshing this collection with new pieces. Message us on WhatsApp to check current availability or be notified the moment it's restocked.</p>
+    <a class="button" id="restockModalWhatsapp" href="#" target="_blank" rel="noopener">Notify me on WhatsApp</a>
+  </div>
+</div>
+<script>
+(function(){
+  try {
+    var t='__vmkart_test__'; window.localStorage.setItem(t,'1'); window.localStorage.removeItem(t);
+  } catch (e) {
+    var mem = {};
+    window.localStorage = {
+      getItem:function(k){ return Object.prototype.hasOwnProperty.call(mem,k) ? mem[k] : null; },
+      setItem:function(k,v){ mem[k]=String(v); },
+      removeItem:function(k){ delete mem[k]; }
+    };
+  }
+})();
+const phone = '917065556674';
+const cartKey = 'vmkart-cart';
+let cart = JSON.parse(localStorage.getItem(cartKey) || '[]');
+
+const pageArtwork = {
+  'Jewels | VMKart': 'cover-jewels.png',
+  'Gifting | VMKart': 'cover-gifting.png',
+  'Home Decor | VMKart': 'cover-home-decor.png',
+  'Seasonal | VMKart': 'cover-festive-seasonal.png',
+  'Healthcare & Electronics | VMKart': 'cover-healthcare-electronics.png'
+};
+const heroArtwork = pageArtwork[document.title];
+if (heroArtwork) {
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    hero.style.backgroundImage = `linear-gradient(rgba(105,88,78,.18),rgba(105,88,78,.18)),url('${heroArtwork}')`;
+    hero.style.backgroundSize = 'cover, contain';
+    hero.style.backgroundRepeat = 'no-repeat, no-repeat';
+    hero.style.backgroundPosition = 'center, center';
+    hero.style.backgroundColor = '#fbf7f2';
+    hero.style.backgroundBlendMode = 'multiply, normal';
+    const heroContent = hero.querySelector('.hero-content');
+    if (heroContent) heroContent.style.display = 'none';
+  }
+}
+
+document.querySelectorAll('.festive-seasonal-cards a.category, .nested-tabs a.category').forEach((tab) => {
+  tab.addEventListener('click', (event) => {
+    event.preventDefault();
+    const group = document.querySelector(tab.getAttribute('href'));
+    if (!group) return;
+    document.querySelectorAll('.sub-tab-group').forEach((section) => {
+      if (section !== group) section.classList.remove('open');
+    });
+    group.classList.toggle('open');
+    if (group.classList.contains('open')) group.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+const money = (amount) => `₹${amount.toLocaleString('en-IN')}`;
+const save = () => localStorage.setItem(cartKey, JSON.stringify(cart));
+
+document.querySelectorAll('.category, .gallery-item').forEach((item) => {
+  if (item.matches('a')) return;
+  if (item.querySelector('.add-cart')) return;
+  const label = item.querySelector('h3, span')?.textContent.trim() || 'this collection';
+  item.classList.add('clickable-item'); item.setAttribute('role', 'link'); item.setAttribute('tabindex', '0');
+  const enquire = () => window.open(`https://wa.me/${phone}?text=${encodeURIComponent(`Hello VMKart, I'm interested in ${label}.`)}`, '_blank', 'noopener');
+  item.addEventListener('click', enquire);
+  item.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); enquire(); } });
+});
+
+document.querySelectorAll('[data-product]').forEach((product) => {
+  const button = product.querySelector('.add-cart');
+  if (!button) return;
+  button.insertAdjacentHTML('beforebegin', '<div class="product-qty" aria-label="Select quantity"><button type="button" class="product-step" data-step="-1">−</button><input type="number" min="1" value="1" aria-label="Quantity"><button type="button" class="product-step" data-step="1">+</button></div>');
+  const input = product.querySelector('.product-qty input');
+  product.querySelectorAll('.product-step').forEach((step) => step.addEventListener('click', () => { input.value = Math.max(1, Number(input.value || 1) + Number(step.dataset.step)); }));
+});
+
+document.querySelectorAll('.add-cart').forEach((button) => button.addEventListener('click', (event) => {
+  event.stopPropagation();
+  const product = button.closest('[data-product]');
+  const name = product.dataset.product;
+  const price = Number(product.dataset.price);
+  const quantity = Math.max(1, Number(product.querySelector('.product-qty input')?.value || 1));
+  const existing = cart.find((item) => item.name === name);
+  if (existing) existing.qty += quantity; else cart.push({ name, price, qty: quantity });
+  save(); renderCart(); openCart();
+}));
+
+document.body.insertAdjacentHTML('beforeend', `
+  <button class="delivery-toggle" type="button">Add Delivery Details</button><button class="cart-toggle" type="button" aria-label="Open cart">Cart <span class="cart-count">0</span></button>
+  <aside class="cart-panel" aria-label="Shopping cart"><div class="cart-head"><h2>Your cart</h2><button class="cart-close" type="button" aria-label="Close cart">×</button></div><div class="cart-items"></div><div class="shipping"><h3>Delivery &amp; packing</h3><label><input type="radio" name="shipping" value="75" checked> Delhi — ₹75</label><label><input type="radio" name="shipping" value="150"> Outside Delhi — ₹150</label><p class="shipping-eta">Usually ships in 2-3 days</p></div><div class="cart-total"></div><div class="payment-box"><h3>Pay by UPI</h3><img src="images/img_012.jpg" alt="UPI QR code for Madanmohan Chawla" loading="lazy" decoding="async"><p>Scan this QR code and pay the total shown above.</p></div><p class="cod-policy"><strong>No Cash on Delivery:</strong> COD orders are not accepted at this time while our dedicated COD setup is being established.</p><div class="customer-details"><h3>Your details</h3><label>Name<input class="customer-name" type="text" autocomplete="name" placeholder="Your full name"></label><label>Phone number<input class="customer-phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="Your contact number"></label><label class="paid-check"><input class="paid-full" type="checkbox"> I confirm that I have paid the full amount shown above.</label></div><p class="returns-policy"><strong>Returns &amp; Exchanges:</strong> During our initial launch phase, returns and exchanges are not available, as our return procedure is currently being established. Please review your order carefully before checkout.</p><button class="button checkout" type="button">I Have Paid — Send Order</button></aside><div class="cart-backdrop"></div>`);
+
+document.querySelector('.customer-details').remove();
+document.querySelectorAll('.nav').forEach((nav) => {
+  nav.insertAdjacentHTML('beforeend', '<div class="header-actions"><a class="header-trending" href="index.html">Home</a><a class="header-trending trending-highlight" href="trending.html">Trending Now</a><a class="header-trending nav-explore" href="#index-ventures">Explore our collection</a><button class="delivery-toggle" type="button">Delivery Details</button><button class="cart-toggle" type="button" aria-label="Open cart">Cart <span class="cart-count">0</span></button></div>');
+});
+document.body.querySelectorAll(':scope > .delivery-toggle, :scope > .cart-toggle').forEach((button) => button.remove());
+document.querySelector('.returns-policy').insertAdjacentHTML('beforebegin', '<label class="checkout-paid"><input type="checkbox"> I confirm that I have paid the full amount.</label>');
+document.body.insertAdjacentHTML('beforeend', `<div class="order-modal" role="dialog" aria-modal="true" aria-label="Delivery details"><div class="order-modal-card"><button class="order-modal-close" type="button" aria-label="Close">×</button><div class="eyebrow">One last step</div><h2>Delivery details</h2><p>Please share the details needed to deliver your order.</p><form class="order-details-form"><label>Name<input name="name" type="text" autocomplete="name" required></label><label>Contact number<input name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit Indian mobile number" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Full delivery address<textarea name="address" rows="3" autocomplete="street-address" required></textarea></label><label>Landmark<input name="landmark" type="text" required></label><label>PIN code<input name="pincode" type="text" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6" title="Enter a valid 6-digit Indian PIN code" required></label><button class="button" type="submit">Send My Order</button></form></div></div>`);
+
+const panel = document.querySelector('.cart-panel');
+const backdrop = document.querySelector('.cart-backdrop');
+const openCart = () => { panel.classList.add('open'); backdrop.classList.add('open'); };
+const closeCart = () => { panel.classList.remove('open'); backdrop.classList.remove('open'); };
+document.querySelectorAll('.cart-toggle').forEach((button) => button.addEventListener('click', openCart));
+document.querySelectorAll('.nav-cart-link').forEach((link) => link.addEventListener('click', (event) => { event.preventDefault(); openCart(); }));
+document.querySelector('.cart-close').addEventListener('click', closeCart);
+backdrop.addEventListener('click', closeCart);
+
+function renderCart() {
+  const items = document.querySelector('.cart-items');
+  const count = cart.reduce((sum, item) => sum + item.qty, 0);
+  document.querySelectorAll('.cart-count').forEach((badge) => { badge.textContent = count; });
+  items.innerHTML = cart.length ? cart.map((item, index) => `<div class="cart-item"><div><strong>${item.name}</strong><small>${money(item.price)} each</small></div><div class="quantity"><button type="button" data-change="${index}" data-step="-1">−</button><span>${item.qty}</span><button type="button" data-change="${index}" data-step="1">+</button></div></div>`).join('') : '<p class="empty-cart">Your cart is empty.</p>';
+  const shipping = Number(document.querySelector('input[name="shipping"]:checked').value);
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  document.querySelector('.cart-total').innerHTML = `<div><span>Items</span><strong>${money(subtotal)}</strong></div><div><span>Delivery</span><strong>${money(shipping)}</strong></div><div class="grand-total"><span>Total</span><strong>${money(subtotal + shipping)}</strong></div>`;
+  document.querySelectorAll('[data-change]').forEach((button) => button.addEventListener('click', () => {
+    const item = cart[button.dataset.change]; item.qty += Number(button.dataset.step);
+    if (item.qty < 1) cart.splice(button.dataset.change, 1); save(); renderCart();
+  }));
+}
+document.querySelectorAll('input[name="shipping"]').forEach((input) => input.addEventListener('change', renderCart));
+const orderModal = document.querySelector('.order-modal');
+let isCheckoutSubmit = false;
+document.querySelectorAll('.delivery-toggle').forEach((button) => button.addEventListener('click', () => {
+  document.querySelector('.order-details-form [type="submit"]').textContent = 'Save Delivery Details';
+  orderModal.classList.add('open');
+}));
+document.querySelector('.checkout').addEventListener('click', () => {
+  if (!cart.length) return;
+  const form = document.querySelector('.order-details-form');
+  const requiredFields = ['name','phone','email','address','landmark','pincode'];
+  if (requiredFields.some((field) => !form.elements[field].value.trim())) { alert('Please add your delivery details first using the Delivery Details button.'); return; }
+  const phoneDigits = form.elements['phone'].value.trim();
+  if (!/^[6-9]\d{9}$/.test(phoneDigits)) { alert('Please enter a valid 10-digit Indian mobile number (starting with 6-9).'); return; }
+  const pincodeDigits = form.elements['pincode'].value.trim();
+  if (!/^[1-9]\d{5}$/.test(pincodeDigits)) { alert('Please enter a valid 6-digit Indian PIN code.'); return; }
+  if (!document.querySelector('.checkout-paid input').checked) { alert('Please confirm that you have paid the full amount.'); return; }
+  isCheckoutSubmit = true;
+  form.dispatchEvent(new Event('submit', { cancelable: true }));
+});
+document.querySelector('.order-modal-close').addEventListener('click', () => orderModal.classList.remove('open'));
+document.querySelector('.order-details-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const fromCheckout = isCheckoutSubmit;
+  isCheckoutSubmit = false;
+  const details = new FormData(event.currentTarget);
+  const customerName = details.get('name').trim();
+  const customerPhone = details.get('phone').trim();
+  const customerEmail = details.get('email').trim();
+  const customerAddress = details.get('address').trim();
+  const customerLandmark = details.get('landmark').trim();
+  const customerPincode = details.get('pincode').trim();
+  if (!fromCheckout) {
+    orderModal.classList.remove('open');
+    alert('Delivery details saved. Now you can order.');
+    return;
+  }
+  const shipping = Number(document.querySelector('input[name="shipping"]:checked').value);
+  const place = shipping === 75 ? 'Delhi' : 'Outside Delhi';
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const order = cart.map((item) => `${item.name} × ${item.qty} — ${money(item.price * item.qty)}`).join('\n');
+  const paidConfirmed = document.querySelector('.checkout-paid input')?.checked;
+  const paymentLine = paidConfirmed
+    ? `\n\nAmount paid: ${money(subtotal + shipping)}\nPayment acknowledgement: Customer confirms full payment has been made.`
+    : `\n\nEstimated total: ${money(subtotal + shipping)}\nPayment status: Not yet confirmed.`;
+  const orderId = 'VMK-' + Date.now().toString(36).toUpperCase();
+  const orderTimestamp = new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+  const message = `Hello VMKart, here are my delivery details and cart.\n\nOrder ID: ${orderId}\nOrder date/time: ${orderTimestamp}\n\nCustomer name: ${customerName}\nCustomer phone: ${customerPhone}\nCustomer email: ${customerEmail}\nDelivery address: ${customerAddress}\nLandmark: ${customerLandmark}\nPIN code: ${customerPincode}\n\nCart:\n${order}\n\nDelivery: ${place} — ${money(shipping)}${paymentLine}`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+  orderModal.classList.remove('open');
+});
+renderCart();
+
+// --- site-wide hamburger menu ---
+(function(){
+  var menu = document.createElement('aside');
+  menu.className = 'site-menu';
+  menu.id = 'siteMenu';
+  menu.setAttribute('aria-label', 'Site menu');
+  menu.innerHTML = '<button type="button" class="site-menu-close" aria-label="Close menu">&times;</button><div class="eyebrow">Navigate VMKart</div><h2>Menu</h2>' +
+    '<a href="index.html">Home</a><a href="trending.html">Trending Now</a><a href="#index-ventures" class="nav-explore">Explore our collection</a><a href="jewels.html">Jewels</a><a href="gifting.html">Gifting</a><a href="home-decor.html">Home Decor</a><a href="seasonal.html">Festive &amp; Seasonal</a><a href="healthcare-electronics.html">Healthcare &amp; Electronics</a><a href="query.html">Query</a>';
+  var backdrop = document.createElement('div');
+  backdrop.className = 'site-menu-backdrop';
+  document.body.appendChild(backdrop);
+  document.body.appendChild(menu);
+
+  var buttons = [];
+  document.querySelectorAll('.nav').forEach(function(nav){
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'menu-toggle';
+    button.setAttribute('aria-label', 'Open menu');
+    button.setAttribute('aria-controls', 'siteMenu');
+    button.setAttribute('aria-expanded', 'false');
+    button.innerHTML = '<span></span><span></span><span></span>';
+    nav.appendChild(button);
+    buttons.push(button);
+  });
+  function closeMenu(){
+    menu.classList.remove('open'); backdrop.classList.remove('open');
+    buttons.forEach(function(button){ button.setAttribute('aria-expanded', 'false'); button.setAttribute('aria-label', 'Open menu'); });
+  }
+  function toggleMenu(){
+    var isOpen = !menu.classList.contains('open');
+    menu.classList.toggle('open', isOpen); backdrop.classList.toggle('open', isOpen);
+    buttons.forEach(function(button){ button.setAttribute('aria-expanded', String(isOpen)); button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu'); });
+  }
+  buttons.forEach(function(button){ button.addEventListener('click', toggleMenu); });
+  var closeX = menu.querySelector('.site-menu-close');
+  if (closeX) closeX.addEventListener('click', closeMenu);
+  backdrop.addEventListener('click', closeMenu);
+  menu.addEventListener('click', function(event){ if (event.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', function(event){ if (event.key === 'Escape') closeMenu(); });
+})();
+
+
+// --- preview-only page router (keeps multi-page site working inside a single-file preview) ---
+(function(){
+  var views = {};
+  document.querySelectorAll('.page-view').forEach(function(v){ views[v.dataset.page] = v; });
+  function showPage(key){
+    if (!views[key]) return;
+    Object.keys(views).forEach(function(k){ views[k].style.display = (k===key) ? 'block' : 'none'; });
+    window.scrollTo(0,0);
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (href === '#index-ventures') {
+      e.preventDefault();
+      showPage('index');
+      var target = document.getElementById('index-ventures');
+      if (target) target.scrollIntoView();
+      return;
+    }
+    var m = href && href.match(/^([\w-]+)\.html$/);
+    var key = m ? m[1] : (href === 'index.html' ? 'index' : null);
+    if (m && views[m[1] === 'index' ? 'index' : m[1]]) {
+      e.preventDefault();
+      showPage(m[1]);
+    }
+  });
+})();
+
+// --- restocking modal: intercept tabs/sections that don't have live products yet ---
+(function(){
+  var NO_PRODUCT_PAGES = {
+    'trending': 'Trending Now',
+    'jewels': 'Jewels',
+    'gifting': 'Gifting',
+    'home-decor': 'Home Decor',
+    'healthcare-electronics': 'Healthcare & Electronics'
+  };
+  var NO_PRODUCT_ANCHORS = {
+    'holi': 'Holi',
+    'christmas': 'Christmas',
+    'other-festivals': 'Other Festivals',
+    'summer': 'Summer',
+    'winter': 'Winter',
+    'autumn': 'Autumn',
+    'spring': 'Spring'
+  };
+
+  var modal = document.getElementById('restockModal');
+  var titleEl = document.getElementById('restockModalTitle');
+  var textEl = document.getElementById('restockModalText');
+  var waEl = document.getElementById('restockModalWhatsapp');
+  var closeBtn = document.getElementById('restockModalClose');
+  if (!modal) return;
+
+  function openRestock(label){
+    titleEl.textContent = label + ' — restocking soon';
+    textEl.textContent = "We're refreshing the " + label + " collection with new pieces. Message us on WhatsApp to check current availability or be notified the moment it's restocked.";
+    waEl.setAttribute('href', 'https://wa.me/?text=' + encodeURIComponent('Hi VMKart, could you let me know when ' + label + ' will be restocked?'));
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  }
+  function closeRestock(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
+  closeBtn.addEventListener('click', closeRestock);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeRestock(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeRestock(); });
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!href) return;
+
+    // Page tabs should always open their matching page. The preview router above
+    // handles the navigation; only collection links inside a page show this modal.
+    var anchorMatch = href.match(/^#([\w-]+)$/);
+    if (anchorMatch && NO_PRODUCT_ANCHORS[anchorMatch[1]]) {
+      e.preventDefault();
+      e.stopPropagation();
+      openRestock(NO_PRODUCT_ANCHORS[anchorMatch[1]]);
+      return;
+    }
+  }, true);
+})();
+</script>
+</body></html>
